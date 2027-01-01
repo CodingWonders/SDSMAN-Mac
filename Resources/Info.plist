@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleIdentifier</key><string>net.codingwonders.SdsManager</string>
+	<key>CFBundleName</key><string>DISMTools System Deployment Services Manager</string>
+	<key>CFBundleDisplayName</key><string>SDS Manager</string>
+	<key>CFBundleExecutable</key><string>SDSMAN</string>
+	<key>CFBundleIconFile</key><string>AppIcon</string>
+	<key>CFBundlePackageType</key><string>APPL</string>
+	<key>CFBundleShortVersionString</key><string>1.0</string>
+	<key>CFBundleVersion</key><string>1</string>
+	<key>CFBundleDevelopmentRegion</key><string>en</string>
+	<key>CFBundleLocalizations</key>
+	<array><string>en</string><string>de</string><string>es</string><string>fr</string><string>hu</string><string>it</string><string>pt-PT</string><string>tr</string><string>zh-Hans</string></array>
+	<key>LSMinimumSystemVersion</key><string>26.0</string>
+	<key>LSApplicationCategoryType</key><string>public.app-category.utilities</string>
+	<key>NSHumanReadableCopyright</key><string>GPL-3.0-or-later. Based on SDSMAN of DISMTools, by CodingWonders Software.</string>
+	<key>NSLocalNetworkUsageDescription</key><string>SDS Manager connects to the deployment server that you enter.</string>
+	<!-- SDS servers in a local network often have no HTTPS. The sign-in window warns about it. -->
+	<key>NSAppTransportSecurity</key><dict><key>NSAllowsArbitraryLoads</key><true/></dict>
+</dict>
+</plist>
